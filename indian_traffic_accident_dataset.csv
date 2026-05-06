@@ -1,0 +1,501 @@
+State/UT,Junction_Type,Vehicle_Age_Years,Human_Age,Human_Sex,Person_Type,Area,Place_Type,Vehicle_Load,Traffic_Violation,Weather,Vehicle_Type,Road_Type,License_Valid,Time_of_Accident,Accident_Occurred
+West Bengal,Straight Road,6,69,Male,Driver,Rural,Village Road,Heavy,Signal Jump,Foggy,Bus,Village Road,Yes,Night,No
+Uttar Pradesh,Roundabout,12,61,Male,Driver,Urban,Highway,Light,No Helmet,Foggy,Auto,City Road,Yes,Morning,Yes
+Haryana,Straight Road,9,62,Female,Driver,Urban,Market Area,Heavy,No Helmet,Storm,Auto,SH,Yes,Evening,Yes
+Goa,Straight Road,16,41,Male,Passenger,Rural,Village Road,Medium,No Helmet,Foggy,Bike,Village Road,Yes,Morning,Yes
+Kerala,T-Junction,16,61,Male,Passenger,Rural,Market Area,Heavy,None,Foggy,Auto,City Road,Yes,Evening,No
+Kerala,Cross Junction,4,45,Male,Driver,Urban,School Zone,Light,Signal Jump,Foggy,Bus,Village Road,Yes,Evening,Yes
+Tamil Nadu,T-Junction,14,70,Male,Passenger,Urban,Village Road,Medium,Drunk Drive,Foggy,Car,Village Road,Yes,Afternoon,Yes
+Kerala,Straight Road,10,61,Female,Passenger,Urban,City Road,Heavy,None,Storm,Auto,Village Road,Yes,Night,Yes
+Ladakh,Cross Junction,1,34,Male,Pedestrian,Urban,Market Area,Medium,None,Storm,Bike,NH,Yes,Afternoon,Yes
+Bihar,Roundabout,15,57,Female,Passenger,Urban,Market Area,Medium,None,Foggy,Bus,NH,Yes,Night,Yes
+Meghalaya,Cross Junction,18,43,Male,Passenger,Urban,City Road,Light,Drunk Drive,Clear,Bus,Village Road,Yes,Night,Yes
+Kerala,Roundabout,17,41,Male,Driver,Urban,Market Area,Light,Wrong Side,Rainy,Car,SH,No,Night,No
+Uttarakhand,T-Junction,3,18,Female,Pedestrian,Rural,City Road,Medium,Drunk Drive,Clear,Bus,NH,No,Evening,Yes
+Maharashtra,Y-Junction,12,31,Female,Pedestrian,Rural,Village Road,Light,Drunk Drive,Rainy,Car,SH,No,Morning,No
+Tripura,Cross Junction,17,21,Female,Passenger,Urban,City Road,Heavy,Drunk Drive,Rainy,Bus,Village Road,No,Night,No
+Madhya Pradesh,T-Junction,6,28,Female,Passenger,Urban,School Zone,Heavy,Signal Jump,Rainy,Car,City Road,No,Evening,Yes
+Jharkhand,Cross Junction,1,56,Female,Pedestrian,Rural,Highway,Light,No Helmet,Clear,Car,NH,Yes,Evening,Yes
+Sikkim,T-Junction,0,57,Male,Driver,Rural,Market Area,Heavy,No Helmet,Storm,Bus,City Road,Yes,Afternoon,No
+Nagaland,T-Junction,0,33,Female,Pedestrian,Rural,Village Road,Light,None,Clear,Bus,NH,Yes,Morning,No
+Himachal Pradesh,Y-Junction,20,30,Male,Driver,Rural,Village Road,Medium,Wrong Side,Storm,Car,City Road,Yes,Night,No
+Jammu and Kashmir,Y-Junction,3,40,Female,Driver,Rural,School Zone,Light,Wrong Side,Storm,Bus,SH,Yes,Afternoon,Yes
+Bihar,Y-Junction,2,41,Male,Driver,Rural,Village Road,Light,Wrong Side,Rainy,Bus,Village Road,No,Afternoon,No
+Odisha,Y-Junction,14,44,Male,Pedestrian,Rural,Market Area,Medium,Wrong Side,Rainy,Car,City Road,No,Night,No
+Uttar Pradesh,Cross Junction,11,21,Male,Pedestrian,Urban,School Zone,Heavy,Signal Jump,Storm,Truck,City Road,No,Night,No
+Uttar Pradesh,T-Junction,9,27,Male,Pedestrian,Rural,Village Road,Heavy,Wrong Side,Storm,Car,City Road,Yes,Evening,No
+Andhra Pradesh,T-Junction,6,69,Male,Driver,Urban,Highway,Light,Wrong Side,Storm,Bus,NH,Yes,Night,No
+Jharkhand,Straight Road,15,65,Male,Driver,Rural,Market Area,Heavy,Signal Jump,Rainy,Bus,City Road,Yes,Afternoon,No
+Karnataka,Cross Junction,10,63,Female,Pedestrian,Urban,School Zone,Light,Drunk Drive,Storm,Bike,Village Road,No,Morning,No
+Ladakh,Roundabout,16,51,Male,Pedestrian,Rural,Highway,Light,Overspeed,Rainy,Bike,NH,No,Afternoon,No
+Karnataka,T-Junction,9,53,Female,Passenger,Urban,Village Road,Heavy,No Helmet,Clear,Car,NH,Yes,Night,Yes
+Sikkim,Straight Road,15,55,Female,Driver,Rural,Highway,Medium,None,Storm,Bus,Village Road,No,Morning,Yes
+Karnataka,Straight Road,11,53,Male,Passenger,Urban,Village Road,Light,Overspeed,Storm,Auto,Village Road,No,Evening,Yes
+Nagaland,Roundabout,1,61,Female,Driver,Urban,Market Area,Light,Drunk Drive,Rainy,Truck,Village Road,Yes,Afternoon,No
+Nagaland,T-Junction,11,48,Male,Pedestrian,Rural,School Zone,Light,Drunk Drive,Foggy,Bus,NH,No,Morning,No
+Gujarat,T-Junction,18,40,Male,Passenger,Urban,School Zone,Heavy,Drunk Drive,Storm,Bike,City Road,Yes,Evening,No
+Bihar,Roundabout,13,58,Male,Passenger,Urban,School Zone,Light,None,Foggy,Truck,NH,No,Evening,No
+Delhi,T-Junction,8,44,Male,Passenger,Rural,Highway,Light,Drunk Drive,Clear,Truck,City Road,Yes,Morning,Yes
+Uttar Pradesh,Roundabout,1,48,Male,Passenger,Urban,City Road,Medium,None,Rainy,Bike,NH,Yes,Evening,No
+Manipur,Roundabout,18,21,Female,Pedestrian,Urban,School Zone,Light,Drunk Drive,Storm,Truck,Village Road,No,Evening,Yes
+Arunachal Pradesh,Cross Junction,18,34,Male,Passenger,Urban,Highway,Light,Wrong Side,Foggy,Car,SH,No,Evening,No
+Haryana,Y-Junction,12,41,Female,Passenger,Rural,Highway,Heavy,None,Rainy,Truck,Village Road,Yes,Night,Yes
+West Bengal,Straight Road,10,18,Female,Driver,Rural,Village Road,Heavy,Drunk Drive,Storm,Bike,NH,Yes,Evening,No
+Sikkim,Cross Junction,1,48,Female,Pedestrian,Urban,Village Road,Heavy,No Helmet,Foggy,Car,SH,Yes,Morning,Yes
+Mizoram,Y-Junction,10,55,Female,Pedestrian,Rural,Highway,Heavy,None,Storm,Car,Village Road,No,Evening,No
+Uttarakhand,Cross Junction,14,47,Female,Driver,Rural,School Zone,Light,No Helmet,Foggy,Bus,Village Road,No,Morning,Yes
+Himachal Pradesh,Cross Junction,11,45,Female,Passenger,Rural,Village Road,Light,Overspeed,Clear,Car,NH,No,Morning,Yes
+Mizoram,Cross Junction,12,69,Female,Driver,Urban,Market Area,Heavy,Drunk Drive,Clear,Bike,SH,Yes,Night,No
+Kerala,Cross Junction,7,23,Male,Passenger,Urban,Market Area,Light,Overspeed,Storm,Truck,City Road,No,Morning,Yes
+Ladakh,Y-Junction,1,56,Female,Pedestrian,Urban,School Zone,Heavy,Wrong Side,Rainy,Bus,City Road,Yes,Night,No
+Tamil Nadu,Roundabout,14,64,Male,Driver,Urban,Highway,Light,Overspeed,Foggy,Car,SH,Yes,Night,No
+Delhi,Y-Junction,14,46,Female,Pedestrian,Urban,Village Road,Light,None,Storm,Truck,City Road,Yes,Evening,No
+West Bengal,Y-Junction,12,36,Male,Driver,Urban,Market Area,Light,Overspeed,Rainy,Bike,City Road,No,Morning,Yes
+Jammu and Kashmir,Straight Road,9,28,Female,Passenger,Rural,Market Area,Light,Signal Jump,Clear,Truck,City Road,Yes,Afternoon,Yes
+Uttar Pradesh,Roundabout,18,63,Male,Pedestrian,Urban,Village Road,Heavy,No Helmet,Foggy,Auto,Village Road,No,Morning,No
+Mizoram,Straight Road,6,25,Female,Driver,Urban,Village Road,Heavy,Wrong Side,Foggy,Bike,Village Road,Yes,Evening,Yes
+Karnataka,Cross Junction,17,62,Female,Pedestrian,Urban,Market Area,Light,Signal Jump,Clear,Car,City Road,No,Night,No
+Assam,Y-Junction,2,38,Female,Driver,Rural,City Road,Medium,Wrong Side,Clear,Truck,City Road,Yes,Evening,No
+Assam,Y-Junction,16,47,Male,Driver,Rural,City Road,Light,No Helmet,Storm,Truck,Village Road,No,Afternoon,Yes
+Uttarakhand,Straight Road,0,30,Female,Pedestrian,Rural,Village Road,Light,Overspeed,Rainy,Auto,SH,No,Afternoon,No
+Gujarat,Cross Junction,9,19,Male,Driver,Urban,School Zone,Light,Wrong Side,Clear,Auto,NH,Yes,Night,Yes
+Haryana,T-Junction,7,44,Male,Passenger,Urban,Village Road,Heavy,Drunk Drive,Clear,Bus,SH,No,Evening,No
+Karnataka,Cross Junction,13,67,Female,Passenger,Rural,School Zone,Heavy,No Helmet,Foggy,Bike,SH,No,Morning,Yes
+Meghalaya,Y-Junction,14,20,Male,Passenger,Urban,School Zone,Medium,Wrong Side,Clear,Car,City Road,Yes,Evening,No
+Meghalaya,Straight Road,15,24,Male,Driver,Urban,City Road,Heavy,Overspeed,Foggy,Truck,City Road,Yes,Evening,No
+Manipur,Cross Junction,9,28,Male,Passenger,Urban,Village Road,Heavy,Overspeed,Clear,Bike,City Road,No,Night,No
+Assam,Cross Junction,17,64,Male,Passenger,Urban,City Road,Heavy,No Helmet,Clear,Truck,SH,No,Afternoon,No
+Telangana,Y-Junction,17,57,Female,Passenger,Urban,Village Road,Heavy,No Helmet,Storm,Bus,SH,No,Evening,Yes
+West Bengal,Cross Junction,17,30,Male,Passenger,Urban,City Road,Medium,Wrong Side,Rainy,Bus,NH,Yes,Morning,Yes
+Tripura,Cross Junction,11,24,Female,Pedestrian,Rural,Village Road,Medium,Overspeed,Storm,Car,City Road,No,Morning,Yes
+Rajasthan,Cross Junction,5,36,Male,Driver,Rural,City Road,Medium,Wrong Side,Rainy,Car,Village Road,Yes,Night,No
+Uttar Pradesh,Straight Road,11,34,Female,Driver,Urban,School Zone,Medium,Drunk Drive,Rainy,Auto,SH,Yes,Evening,Yes
+Haryana,T-Junction,11,60,Female,Pedestrian,Rural,Village Road,Heavy,Wrong Side,Rainy,Auto,Village Road,Yes,Night,Yes
+Andhra Pradesh,T-Junction,18,55,Female,Passenger,Urban,School Zone,Light,Wrong Side,Foggy,Car,Village Road,No,Morning,No
+Haryana,Straight Road,20,65,Male,Driver,Rural,Market Area,Heavy,Drunk Drive,Foggy,Auto,NH,Yes,Afternoon,Yes
+Haryana,Roundabout,8,24,Male,Pedestrian,Urban,School Zone,Heavy,None,Rainy,Car,City Road,Yes,Afternoon,No
+Uttarakhand,T-Junction,7,26,Female,Passenger,Rural,Highway,Medium,Drunk Drive,Storm,Truck,Village Road,Yes,Evening,No
+Tamil Nadu,T-Junction,14,69,Female,Driver,Rural,City Road,Medium,None,Rainy,Bus,NH,Yes,Night,Yes
+Karnataka,T-Junction,12,65,Female,Passenger,Urban,Highway,Light,Drunk Drive,Storm,Car,Village Road,Yes,Evening,Yes
+Rajasthan,T-Junction,12,70,Female,Driver,Rural,Market Area,Light,Signal Jump,Foggy,Car,City Road,Yes,Morning,Yes
+Madhya Pradesh,Straight Road,11,40,Male,Driver,Urban,City Road,Medium,No Helmet,Clear,Truck,NH,No,Afternoon,No
+Sikkim,T-Junction,2,59,Male,Driver,Rural,City Road,Light,Drunk Drive,Rainy,Bike,NH,Yes,Morning,Yes
+Rajasthan,T-Junction,1,48,Female,Passenger,Urban,School Zone,Light,Overspeed,Rainy,Car,Village Road,Yes,Night,No
+Nagaland,T-Junction,15,34,Male,Driver,Rural,Village Road,Medium,None,Storm,Car,City Road,Yes,Morning,No
+Punjab,Y-Junction,18,30,Female,Passenger,Urban,Market Area,Heavy,Signal Jump,Clear,Car,SH,No,Evening,Yes
+Arunachal Pradesh,Roundabout,14,39,Female,Pedestrian,Urban,Highway,Light,Drunk Drive,Clear,Car,Village Road,Yes,Morning,Yes
+Jammu and Kashmir,Roundabout,3,25,Male,Passenger,Urban,Highway,Medium,Overspeed,Rainy,Truck,SH,Yes,Afternoon,Yes
+Arunachal Pradesh,Cross Junction,2,27,Male,Driver,Rural,City Road,Light,Wrong Side,Clear,Truck,City Road,Yes,Morning,Yes
+Jharkhand,Cross Junction,8,47,Female,Passenger,Rural,Village Road,Medium,None,Clear,Car,SH,Yes,Morning,Yes
+Kerala,Cross Junction,15,41,Female,Driver,Rural,City Road,Medium,None,Rainy,Bus,Village Road,No,Afternoon,No
+Meghalaya,Y-Junction,5,51,Female,Driver,Rural,Market Area,Heavy,Drunk Drive,Storm,Bus,SH,Yes,Morning,No
+Jharkhand,Roundabout,16,35,Male,Passenger,Rural,Market Area,Light,Wrong Side,Storm,Truck,NH,Yes,Night,Yes
+Goa,T-Junction,19,21,Male,Driver,Urban,City Road,Light,Overspeed,Foggy,Auto,Village Road,Yes,Night,Yes
+Delhi,Cross Junction,19,47,Male,Passenger,Urban,Market Area,Light,Wrong Side,Clear,Auto,NH,No,Morning,Yes
+Madhya Pradesh,Cross Junction,14,32,Female,Driver,Urban,City Road,Medium,Drunk Drive,Rainy,Bus,NH,No,Morning,No
+Jharkhand,T-Junction,10,24,Female,Pedestrian,Urban,City Road,Light,Wrong Side,Foggy,Auto,City Road,No,Morning,No
+Tamil Nadu,Cross Junction,17,34,Male,Driver,Urban,School Zone,Heavy,No Helmet,Foggy,Bike,NH,Yes,Evening,No
+Goa,Y-Junction,18,33,Female,Passenger,Rural,Market Area,Light,None,Rainy,Car,City Road,Yes,Night,No
+Sikkim,Straight Road,3,50,Male,Driver,Urban,Village Road,Medium,Signal Jump,Rainy,Truck,NH,Yes,Afternoon,Yes
+Mizoram,Straight Road,3,38,Male,Pedestrian,Rural,School Zone,Medium,Signal Jump,Rainy,Bike,City Road,Yes,Afternoon,No
+Telangana,Straight Road,19,46,Female,Pedestrian,Rural,Highway,Heavy,Signal Jump,Storm,Auto,SH,Yes,Afternoon,Yes
+Himachal Pradesh,T-Junction,17,69,Male,Passenger,Urban,School Zone,Heavy,None,Rainy,Truck,Village Road,Yes,Morning,No
+Uttar Pradesh,Y-Junction,9,19,Female,Pedestrian,Urban,Village Road,Light,No Helmet,Rainy,Truck,SH,Yes,Morning,Yes
+Chhattisgarh,T-Junction,16,33,Female,Passenger,Urban,Village Road,Heavy,No Helmet,Clear,Bus,SH,Yes,Morning,Yes
+Maharashtra,Cross Junction,12,67,Male,Passenger,Rural,School Zone,Light,Drunk Drive,Foggy,Bike,Village Road,No,Morning,Yes
+Mizoram,T-Junction,4,58,Male,Pedestrian,Urban,City Road,Light,Signal Jump,Clear,Truck,NH,Yes,Afternoon,No
+Manipur,Y-Junction,20,55,Male,Driver,Rural,Market Area,Heavy,Drunk Drive,Storm,Car,Village Road,Yes,Night,No
+Karnataka,Y-Junction,13,18,Female,Driver,Rural,Village Road,Heavy,No Helmet,Storm,Bike,City Road,No,Evening,Yes
+Haryana,Roundabout,10,34,Female,Passenger,Urban,City Road,Light,Signal Jump,Foggy,Bus,SH,No,Afternoon,Yes
+Nagaland,Roundabout,11,70,Male,Pedestrian,Urban,School Zone,Light,Wrong Side,Rainy,Bus,SH,Yes,Evening,No
+Tamil Nadu,T-Junction,11,70,Female,Pedestrian,Urban,Highway,Heavy,Signal Jump,Storm,Truck,NH,Yes,Night,Yes
+Telangana,Cross Junction,17,53,Female,Pedestrian,Rural,City Road,Heavy,No Helmet,Foggy,Auto,City Road,Yes,Morning,Yes
+Nagaland,Cross Junction,12,56,Male,Pedestrian,Urban,Highway,Medium,Signal Jump,Clear,Bus,NH,Yes,Night,Yes
+Assam,Straight Road,17,70,Female,Pedestrian,Urban,School Zone,Light,Drunk Drive,Foggy,Auto,SH,Yes,Night,Yes
+Manipur,T-Junction,19,27,Female,Driver,Rural,Highway,Light,Signal Jump,Foggy,Bus,SH,No,Afternoon,No
+Haryana,Roundabout,13,45,Female,Pedestrian,Urban,Village Road,Heavy,Wrong Side,Foggy,Bike,SH,No,Night,Yes
+Tripura,Straight Road,14,32,Female,Pedestrian,Urban,Market Area,Heavy,Drunk Drive,Storm,Truck,NH,Yes,Morning,No
+Sikkim,Straight Road,14,38,Female,Driver,Urban,City Road,Light,Drunk Drive,Storm,Bike,Village Road,No,Evening,No
+West Bengal,Roundabout,2,44,Female,Driver,Rural,School Zone,Medium,No Helmet,Storm,Auto,City Road,No,Evening,No
+Bihar,Cross Junction,7,22,Female,Passenger,Urban,School Zone,Heavy,Signal Jump,Clear,Bus,City Road,No,Evening,No
+Kerala,Y-Junction,19,28,Male,Driver,Urban,Market Area,Heavy,No Helmet,Foggy,Auto,City Road,Yes,Morning,No
+Uttar Pradesh,Roundabout,4,58,Female,Pedestrian,Rural,Village Road,Heavy,Drunk Drive,Storm,Car,Village Road,Yes,Night,Yes
+Kerala,Y-Junction,15,33,Male,Driver,Urban,City Road,Light,Signal Jump,Foggy,Bike,City Road,No,Night,No
+Assam,Roundabout,10,36,Male,Pedestrian,Urban,Highway,Light,Wrong Side,Clear,Bus,NH,No,Morning,Yes
+Maharashtra,Y-Junction,10,26,Female,Pedestrian,Urban,Market Area,Medium,No Helmet,Storm,Bike,Village Road,Yes,Night,No
+Uttar Pradesh,T-Junction,0,46,Male,Driver,Rural,City Road,Heavy,Signal Jump,Clear,Bike,City Road,No,Evening,No
+Andhra Pradesh,Y-Junction,12,40,Male,Driver,Rural,Highway,Medium,Drunk Drive,Clear,Auto,NH,Yes,Evening,No
+Puducherry,T-Junction,1,50,Male,Passenger,Urban,Highway,Heavy,Drunk Drive,Clear,Bus,City Road,No,Afternoon,Yes
+Goa,Straight Road,20,35,Male,Driver,Rural,School Zone,Light,Wrong Side,Foggy,Auto,NH,Yes,Night,No
+Tripura,Y-Junction,15,36,Female,Pedestrian,Rural,School Zone,Light,No Helmet,Foggy,Car,SH,Yes,Evening,Yes
+Haryana,Cross Junction,13,55,Male,Driver,Rural,Highway,Light,Drunk Drive,Storm,Car,Village Road,Yes,Afternoon,No
+Assam,Y-Junction,19,67,Male,Driver,Urban,City Road,Medium,Signal Jump,Clear,Bike,SH,Yes,Evening,No
+Nagaland,Y-Junction,2,69,Female,Passenger,Urban,School Zone,Heavy,No Helmet,Rainy,Truck,SH,Yes,Evening,Yes
+Arunachal Pradesh,T-Junction,8,32,Female,Pedestrian,Rural,Village Road,Medium,Wrong Side,Clear,Bike,NH,No,Night,Yes
+Arunachal Pradesh,Roundabout,20,22,Male,Pedestrian,Rural,Highway,Light,Overspeed,Foggy,Auto,SH,No,Night,Yes
+Meghalaya,Y-Junction,19,24,Female,Passenger,Urban,Highway,Medium,Overspeed,Clear,Bike,NH,No,Morning,No
+Andhra Pradesh,Cross Junction,8,25,Female,Pedestrian,Urban,Market Area,Medium,Drunk Drive,Storm,Bus,NH,No,Evening,No
+Manipur,T-Junction,20,70,Female,Pedestrian,Urban,Highway,Heavy,No Helmet,Foggy,Car,SH,Yes,Morning,Yes
+Telangana,Cross Junction,9,22,Male,Driver,Rural,Highway,Light,No Helmet,Rainy,Car,Village Road,Yes,Night,Yes
+Karnataka,Y-Junction,6,38,Female,Passenger,Rural,City Road,Light,Signal Jump,Storm,Car,Village Road,No,Morning,Yes
+Odisha,Y-Junction,0,34,Male,Passenger,Rural,City Road,Light,Wrong Side,Clear,Auto,SH,No,Night,Yes
+Bihar,T-Junction,10,27,Female,Driver,Urban,Village Road,Heavy,Drunk Drive,Rainy,Truck,SH,Yes,Night,No
+Bihar,Y-Junction,6,49,Male,Driver,Rural,City Road,Heavy,Wrong Side,Rainy,Bike,Village Road,Yes,Afternoon,Yes
+Delhi,Straight Road,10,36,Female,Pedestrian,Urban,School Zone,Light,Signal Jump,Clear,Auto,NH,Yes,Afternoon,Yes
+Nagaland,Straight Road,2,55,Female,Passenger,Urban,Market Area,Medium,No Helmet,Clear,Bike,Village Road,No,Afternoon,Yes
+Mizoram,Cross Junction,3,38,Male,Passenger,Urban,Market Area,Light,Wrong Side,Storm,Auto,SH,Yes,Afternoon,No
+Manipur,T-Junction,17,18,Female,Passenger,Urban,Market Area,Heavy,Signal Jump,Storm,Bus,NH,Yes,Evening,Yes
+West Bengal,Cross Junction,11,40,Male,Passenger,Urban,Market Area,Heavy,Wrong Side,Foggy,Auto,SH,No,Evening,No
+Assam,Straight Road,6,53,Female,Driver,Rural,Village Road,Light,None,Clear,Auto,City Road,No,Morning,Yes
+Goa,Cross Junction,12,18,Female,Driver,Rural,City Road,Heavy,Drunk Drive,Storm,Car,NH,Yes,Evening,No
+Manipur,Straight Road,5,43,Male,Pedestrian,Rural,City Road,Heavy,Wrong Side,Storm,Auto,SH,Yes,Afternoon,No
+Tripura,Cross Junction,5,36,Female,Passenger,Rural,Market Area,Medium,None,Clear,Car,City Road,No,Afternoon,No
+Gujarat,Y-Junction,4,34,Female,Driver,Urban,Highway,Medium,Overspeed,Foggy,Bike,NH,No,Afternoon,No
+Ladakh,T-Junction,15,58,Male,Driver,Rural,City Road,Light,None,Storm,Bike,Village Road,No,Night,Yes
+Andhra Pradesh,Straight Road,20,21,Male,Pedestrian,Urban,Market Area,Light,Drunk Drive,Foggy,Bus,City Road,Yes,Afternoon,Yes
+Uttar Pradesh,Y-Junction,9,49,Male,Pedestrian,Urban,Village Road,Heavy,Signal Jump,Storm,Auto,City Road,No,Evening,No
+Telangana,Straight Road,10,31,Male,Pedestrian,Rural,Market Area,Medium,None,Foggy,Bike,SH,No,Evening,Yes
+Himachal Pradesh,T-Junction,12,62,Female,Driver,Urban,Highway,Heavy,No Helmet,Foggy,Auto,Village Road,No,Morning,No
+Himachal Pradesh,Straight Road,18,34,Female,Pedestrian,Rural,Highway,Light,No Helmet,Storm,Car,NH,No,Night,No
+Goa,Roundabout,10,28,Female,Passenger,Urban,City Road,Medium,No Helmet,Storm,Truck,NH,No,Night,Yes
+Jammu and Kashmir,Roundabout,5,38,Male,Passenger,Urban,Highway,Light,Drunk Drive,Storm,Auto,NH,Yes,Morning,Yes
+Gujarat,T-Junction,0,36,Male,Passenger,Urban,City Road,Heavy,None,Rainy,Bus,City Road,No,Afternoon,No
+Bihar,T-Junction,4,68,Male,Driver,Rural,School Zone,Medium,Drunk Drive,Storm,Bus,City Road,No,Morning,No
+Assam,Straight Road,20,39,Female,Driver,Rural,Highway,Medium,Overspeed,Foggy,Truck,City Road,No,Morning,Yes
+Punjab,Roundabout,17,58,Female,Passenger,Urban,Village Road,Medium,None,Foggy,Truck,NH,No,Evening,Yes
+Andhra Pradesh,Y-Junction,19,35,Female,Pedestrian,Urban,City Road,Heavy,No Helmet,Foggy,Bike,SH,Yes,Morning,No
+Jharkhand,Roundabout,20,68,Female,Passenger,Rural,City Road,Medium,None,Rainy,Auto,NH,Yes,Evening,Yes
+Goa,T-Junction,3,45,Male,Pedestrian,Urban,City Road,Medium,Drunk Drive,Clear,Bike,NH,No,Afternoon,No
+Delhi,Roundabout,11,62,Male,Passenger,Rural,School Zone,Light,No Helmet,Clear,Auto,City Road,Yes,Morning,Yes
+Maharashtra,Y-Junction,12,49,Male,Driver,Urban,Highway,Heavy,Wrong Side,Storm,Bus,Village Road,No,Night,Yes
+Maharashtra,T-Junction,4,36,Female,Driver,Urban,School Zone,Heavy,Wrong Side,Rainy,Truck,City Road,Yes,Morning,No
+Karnataka,Cross Junction,3,48,Female,Driver,Rural,Market Area,Heavy,None,Clear,Bus,City Road,No,Afternoon,No
+Andhra Pradesh,Roundabout,6,32,Male,Pedestrian,Rural,City Road,Medium,Drunk Drive,Clear,Truck,City Road,Yes,Night,Yes
+Bihar,Cross Junction,3,24,Male,Pedestrian,Urban,Highway,Medium,Drunk Drive,Rainy,Truck,NH,No,Morning,No
+Maharashtra,Cross Junction,10,67,Female,Pedestrian,Urban,Market Area,Medium,Overspeed,Clear,Truck,NH,Yes,Morning,No
+Assam,Cross Junction,11,21,Female,Pedestrian,Rural,City Road,Heavy,Signal Jump,Rainy,Bike,SH,Yes,Morning,No
+Maharashtra,Y-Junction,0,19,Female,Driver,Urban,Village Road,Heavy,None,Storm,Truck,Village Road,Yes,Night,Yes
+Arunachal Pradesh,Straight Road,10,36,Male,Passenger,Urban,School Zone,Medium,Wrong Side,Storm,Truck,NH,No,Morning,Yes
+Himachal Pradesh,Cross Junction,12,23,Female,Pedestrian,Rural,Market Area,Light,Signal Jump,Clear,Car,Village Road,Yes,Morning,Yes
+Jharkhand,Y-Junction,9,53,Male,Passenger,Urban,School Zone,Medium,Signal Jump,Storm,Bike,NH,No,Night,No
+Madhya Pradesh,Y-Junction,14,51,Female,Passenger,Urban,Market Area,Light,Drunk Drive,Rainy,Auto,City Road,Yes,Afternoon,Yes
+Bihar,Roundabout,16,67,Female,Pedestrian,Rural,Highway,Heavy,Signal Jump,Foggy,Car,Village Road,No,Morning,No
+Madhya Pradesh,Straight Road,5,64,Male,Passenger,Urban,School Zone,Light,Drunk Drive,Clear,Bus,SH,Yes,Morning,Yes
+Mizoram,Roundabout,14,37,Male,Driver,Rural,City Road,Medium,None,Rainy,Car,City Road,No,Morning,Yes
+Manipur,Y-Junction,18,30,Male,Driver,Urban,Highway,Medium,Wrong Side,Foggy,Car,NH,Yes,Afternoon,Yes
+Manipur,Roundabout,17,35,Male,Passenger,Rural,Village Road,Heavy,Drunk Drive,Clear,Bus,City Road,Yes,Evening,Yes
+Delhi,T-Junction,0,30,Male,Pedestrian,Urban,City Road,Medium,Wrong Side,Storm,Auto,SH,Yes,Afternoon,No
+Himachal Pradesh,Roundabout,20,41,Female,Passenger,Urban,City Road,Light,None,Clear,Truck,City Road,No,Evening,No
+Sikkim,T-Junction,10,51,Male,Pedestrian,Urban,Highway,Light,None,Storm,Bus,City Road,Yes,Afternoon,Yes
+Jharkhand,Straight Road,13,26,Female,Pedestrian,Urban,Market Area,Heavy,No Helmet,Foggy,Car,SH,Yes,Morning,Yes
+Meghalaya,T-Junction,5,26,Female,Driver,Urban,Village Road,Light,Signal Jump,Foggy,Truck,City Road,Yes,Afternoon,No
+Punjab,Cross Junction,1,48,Male,Passenger,Rural,City Road,Light,Wrong Side,Rainy,Bike,Village Road,Yes,Morning,Yes
+Tamil Nadu,Y-Junction,2,58,Male,Pedestrian,Urban,City Road,Light,None,Foggy,Car,City Road,No,Morning,Yes
+Uttar Pradesh,T-Junction,5,30,Male,Driver,Urban,Highway,Medium,Drunk Drive,Foggy,Truck,NH,No,Afternoon,No
+Goa,T-Junction,18,28,Female,Pedestrian,Urban,Highway,Light,Signal Jump,Clear,Auto,Village Road,No,Evening,No
+Himachal Pradesh,Straight Road,15,52,Male,Passenger,Rural,School Zone,Medium,Signal Jump,Rainy,Bus,SH,No,Evening,Yes
+Rajasthan,Y-Junction,18,47,Female,Pedestrian,Rural,Market Area,Light,None,Storm,Auto,NH,Yes,Evening,Yes
+Kerala,T-Junction,9,25,Female,Passenger,Rural,School Zone,Heavy,Signal Jump,Storm,Bus,City Road,No,Evening,No
+Haryana,Straight Road,17,20,Male,Pedestrian,Rural,Highway,Light,Overspeed,Foggy,Truck,City Road,No,Morning,Yes
+Delhi,Cross Junction,13,67,Male,Pedestrian,Rural,Market Area,Light,None,Rainy,Bus,SH,No,Morning,No
+Maharashtra,Y-Junction,6,48,Female,Pedestrian,Urban,Market Area,Medium,Signal Jump,Storm,Truck,Village Road,Yes,Evening,Yes
+Karnataka,Roundabout,15,22,Male,Passenger,Urban,Highway,Medium,None,Rainy,Car,NH,No,Evening,No
+Haryana,Roundabout,14,29,Female,Driver,Urban,Highway,Light,Overspeed,Storm,Bus,City Road,Yes,Afternoon,Yes
+Sikkim,Roundabout,7,62,Female,Driver,Rural,School Zone,Heavy,Drunk Drive,Rainy,Bus,Village Road,No,Night,No
+Mizoram,Cross Junction,19,40,Female,Passenger,Urban,Village Road,Heavy,Signal Jump,Foggy,Auto,Village Road,No,Evening,Yes
+Punjab,Y-Junction,8,32,Female,Pedestrian,Urban,City Road,Heavy,Wrong Side,Rainy,Car,NH,No,Evening,Yes
+Arunachal Pradesh,Straight Road,7,70,Male,Driver,Urban,Village Road,Light,No Helmet,Storm,Bus,City Road,No,Evening,No
+Manipur,Y-Junction,11,35,Male,Driver,Urban,Village Road,Light,Drunk Drive,Rainy,Bus,NH,Yes,Afternoon,Yes
+Odisha,T-Junction,0,69,Male,Passenger,Rural,Village Road,Light,Signal Jump,Storm,Truck,SH,Yes,Evening,Yes
+Jharkhand,Straight Road,7,48,Male,Pedestrian,Rural,Highway,Medium,Overspeed,Storm,Truck,SH,No,Afternoon,Yes
+Nagaland,Cross Junction,13,20,Male,Driver,Rural,Village Road,Heavy,Signal Jump,Storm,Auto,SH,Yes,Morning,No
+Assam,Straight Road,19,27,Female,Pedestrian,Urban,Market Area,Light,None,Clear,Bike,Village Road,No,Afternoon,Yes
+Punjab,Cross Junction,2,24,Female,Pedestrian,Rural,School Zone,Heavy,Overspeed,Storm,Auto,SH,Yes,Morning,No
+Karnataka,Cross Junction,11,68,Female,Driver,Rural,City Road,Heavy,Wrong Side,Clear,Truck,City Road,No,Morning,Yes
+West Bengal,Straight Road,3,34,Female,Pedestrian,Urban,City Road,Light,None,Foggy,Bus,NH,Yes,Night,No
+Chhattisgarh,Cross Junction,0,56,Male,Driver,Urban,City Road,Light,Wrong Side,Rainy,Bus,Village Road,No,Afternoon,Yes
+Rajasthan,Cross Junction,10,53,Female,Driver,Urban,Highway,Heavy,Drunk Drive,Clear,Bus,SH,Yes,Night,No
+Sikkim,Straight Road,2,47,Male,Driver,Rural,School Zone,Light,None,Clear,Bus,Village Road,No,Afternoon,Yes
+Maharashtra,Roundabout,6,47,Male,Pedestrian,Urban,Highway,Light,Signal Jump,Rainy,Auto,Village Road,No,Morning,No
+Himachal Pradesh,Y-Junction,13,49,Female,Passenger,Urban,Village Road,Light,None,Storm,Bike,Village Road,Yes,Morning,No
+Mizoram,Cross Junction,16,39,Male,Passenger,Rural,Market Area,Medium,Overspeed,Clear,Truck,NH,Yes,Night,No
+Manipur,T-Junction,19,24,Female,Pedestrian,Urban,City Road,Light,None,Clear,Car,SH,Yes,Evening,No
+Tamil Nadu,Cross Junction,3,31,Female,Pedestrian,Rural,City Road,Light,Signal Jump,Clear,Truck,SH,No,Evening,No
+Haryana,T-Junction,10,55,Male,Driver,Rural,Market Area,Medium,Wrong Side,Storm,Bike,Village Road,Yes,Morning,Yes
+Maharashtra,Roundabout,2,48,Male,Driver,Rural,Village Road,Heavy,Wrong Side,Clear,Auto,City Road,Yes,Night,No
+Ladakh,Straight Road,15,25,Female,Passenger,Urban,Highway,Medium,Signal Jump,Foggy,Truck,SH,Yes,Evening,Yes
+Mizoram,Y-Junction,9,49,Female,Pedestrian,Rural,City Road,Heavy,Overspeed,Foggy,Bike,NH,No,Afternoon,No
+Maharashtra,Straight Road,9,57,Male,Passenger,Urban,Village Road,Heavy,None,Storm,Bus,SH,No,Afternoon,Yes
+Odisha,Cross Junction,2,48,Female,Passenger,Urban,City Road,Light,Drunk Drive,Clear,Bus,NH,No,Morning,No
+Puducherry,Roundabout,19,27,Female,Driver,Rural,Market Area,Light,Wrong Side,Clear,Bike,City Road,No,Evening,Yes
+Chhattisgarh,Roundabout,18,25,Female,Driver,Urban,Market Area,Light,Overspeed,Clear,Auto,SH,Yes,Night,Yes
+Sikkim,Straight Road,10,18,Male,Driver,Urban,City Road,Medium,No Helmet,Storm,Car,City Road,Yes,Night,Yes
+West Bengal,Cross Junction,17,34,Female,Passenger,Urban,School Zone,Light,No Helmet,Clear,Auto,Village Road,Yes,Evening,Yes
+Rajasthan,Y-Junction,15,25,Female,Pedestrian,Rural,City Road,Heavy,None,Foggy,Car,SH,Yes,Night,No
+Karnataka,Straight Road,17,63,Male,Driver,Rural,Market Area,Light,Wrong Side,Storm,Bike,City Road,No,Evening,No
+Uttar Pradesh,Y-Junction,16,52,Female,Passenger,Rural,City Road,Heavy,No Helmet,Foggy,Bike,SH,Yes,Afternoon,No
+Ladakh,T-Junction,19,68,Male,Driver,Urban,Market Area,Light,Drunk Drive,Storm,Auto,Village Road,No,Afternoon,No
+Assam,T-Junction,19,42,Female,Driver,Urban,School Zone,Light,Signal Jump,Rainy,Bus,SH,Yes,Afternoon,No
+Jammu and Kashmir,Roundabout,7,37,Female,Pedestrian,Rural,Market Area,Light,None,Storm,Bus,NH,No,Afternoon,No
+Meghalaya,T-Junction,6,64,Female,Passenger,Rural,City Road,Light,Overspeed,Storm,Bus,City Road,No,Night,Yes
+Himachal Pradesh,Cross Junction,3,31,Male,Passenger,Urban,City Road,Heavy,No Helmet,Storm,Bus,City Road,No,Night,Yes
+West Bengal,Roundabout,4,25,Male,Pedestrian,Urban,Village Road,Medium,Drunk Drive,Storm,Car,NH,No,Morning,No
+Meghalaya,Straight Road,8,57,Female,Passenger,Urban,Highway,Light,Overspeed,Foggy,Truck,SH,No,Night,No
+Uttar Pradesh,Roundabout,9,39,Female,Driver,Rural,Market Area,Light,Wrong Side,Foggy,Bus,NH,No,Night,Yes
+Uttarakhand,Straight Road,8,47,Male,Passenger,Rural,School Zone,Heavy,Drunk Drive,Storm,Bus,City Road,No,Morning,Yes
+Jharkhand,Straight Road,8,53,Female,Driver,Urban,City Road,Medium,Signal Jump,Storm,Auto,Village Road,Yes,Morning,No
+Telangana,Cross Junction,16,39,Female,Passenger,Urban,Village Road,Light,Signal Jump,Storm,Car,NH,Yes,Afternoon,No
+Ladakh,Straight Road,0,51,Male,Driver,Urban,Highway,Medium,No Helmet,Foggy,Bike,Village Road,Yes,Morning,No
+Mizoram,Roundabout,13,51,Female,Passenger,Rural,Market Area,Medium,Wrong Side,Clear,Truck,Village Road,Yes,Night,Yes
+Bihar,Y-Junction,9,54,Male,Passenger,Urban,Highway,Heavy,Drunk Drive,Foggy,Auto,Village Road,Yes,Morning,Yes
+West Bengal,Cross Junction,20,38,Male,Pedestrian,Rural,Highway,Medium,No Helmet,Rainy,Bus,SH,Yes,Evening,Yes
+West Bengal,Cross Junction,17,27,Female,Passenger,Urban,School Zone,Light,None,Rainy,Truck,NH,Yes,Afternoon,No
+Mizoram,Cross Junction,15,52,Male,Pedestrian,Rural,Highway,Medium,No Helmet,Clear,Bike,NH,Yes,Evening,No
+Punjab,Y-Junction,5,54,Male,Pedestrian,Urban,School Zone,Heavy,Drunk Drive,Clear,Truck,SH,No,Night,Yes
+Ladakh,Y-Junction,0,42,Female,Driver,Urban,City Road,Medium,No Helmet,Clear,Bus,SH,Yes,Night,Yes
+Himachal Pradesh,Y-Junction,11,38,Male,Pedestrian,Rural,Highway,Heavy,Signal Jump,Storm,Truck,SH,No,Afternoon,No
+Himachal Pradesh,Cross Junction,9,29,Male,Driver,Urban,Market Area,Heavy,None,Foggy,Car,City Road,No,Night,No
+Himachal Pradesh,Straight Road,17,39,Female,Driver,Urban,Highway,Medium,Drunk Drive,Foggy,Car,SH,No,Evening,Yes
+Tamil Nadu,Cross Junction,6,38,Male,Passenger,Rural,School Zone,Medium,Wrong Side,Storm,Truck,NH,No,Morning,No
+Jharkhand,Cross Junction,2,35,Female,Pedestrian,Rural,Highway,Medium,Overspeed,Storm,Car,City Road,Yes,Evening,Yes
+Tamil Nadu,Cross Junction,7,61,Male,Pedestrian,Rural,Market Area,Light,Wrong Side,Clear,Auto,City Road,No,Night,Yes
+Puducherry,Straight Road,1,68,Male,Driver,Urban,School Zone,Heavy,Overspeed,Foggy,Car,SH,Yes,Afternoon,Yes
+Tripura,Y-Junction,11,49,Male,Pedestrian,Rural,City Road,Medium,No Helmet,Foggy,Bike,NH,Yes,Evening,Yes
+Manipur,Straight Road,0,22,Male,Passenger,Rural,Market Area,Medium,Overspeed,Foggy,Bike,SH,No,Night,Yes
+Mizoram,T-Junction,8,33,Female,Passenger,Rural,City Road,Medium,None,Clear,Bus,City Road,Yes,Night,No
+Gujarat,T-Junction,10,64,Male,Pedestrian,Urban,Highway,Heavy,Signal Jump,Rainy,Bike,City Road,Yes,Afternoon,No
+Chhattisgarh,Y-Junction,14,23,Male,Passenger,Rural,Highway,Heavy,No Helmet,Clear,Bus,City Road,No,Evening,Yes
+Manipur,Cross Junction,10,70,Male,Passenger,Rural,Highway,Heavy,Overspeed,Storm,Auto,Village Road,No,Night,No
+Tripura,Y-Junction,17,26,Male,Driver,Urban,Village Road,Heavy,Overspeed,Clear,Auto,City Road,No,Morning,No
+Tripura,Cross Junction,19,22,Male,Passenger,Rural,School Zone,Light,None,Storm,Bike,City Road,No,Afternoon,No
+Nagaland,Roundabout,6,31,Male,Passenger,Rural,City Road,Heavy,No Helmet,Rainy,Bike,SH,Yes,Morning,Yes
+Madhya Pradesh,Roundabout,5,64,Female,Passenger,Rural,Market Area,Light,Signal Jump,Storm,Bike,City Road,No,Evening,Yes
+Arunachal Pradesh,Straight Road,19,21,Female,Driver,Rural,Village Road,Light,None,Foggy,Truck,City Road,No,Afternoon,Yes
+Uttarakhand,Y-Junction,20,24,Female,Passenger,Rural,City Road,Medium,Drunk Drive,Storm,Car,City Road,Yes,Evening,Yes
+Gujarat,Straight Road,15,61,Female,Passenger,Urban,Market Area,Heavy,None,Clear,Bus,NH,No,Afternoon,Yes
+Puducherry,T-Junction,0,56,Female,Passenger,Urban,Highway,Light,No Helmet,Foggy,Car,SH,Yes,Evening,No
+Himachal Pradesh,Cross Junction,4,50,Male,Driver,Urban,Highway,Light,Signal Jump,Clear,Car,Village Road,No,Night,Yes
+Gujarat,Roundabout,16,62,Male,Driver,Rural,Market Area,Light,No Helmet,Rainy,Bus,Village Road,Yes,Morning,No
+Telangana,Cross Junction,5,65,Female,Passenger,Rural,School Zone,Light,Signal Jump,Clear,Bus,City Road,No,Night,Yes
+Chhattisgarh,Cross Junction,8,45,Male,Pedestrian,Urban,Village Road,Medium,Overspeed,Clear,Bus,City Road,Yes,Evening,No
+Madhya Pradesh,Roundabout,11,34,Male,Pedestrian,Urban,Highway,Heavy,Signal Jump,Clear,Bus,City Road,Yes,Night,Yes
+Assam,Roundabout,7,48,Male,Passenger,Rural,Market Area,Light,Signal Jump,Rainy,Car,SH,No,Afternoon,No
+Ladakh,Y-Junction,9,43,Female,Pedestrian,Urban,Highway,Light,Wrong Side,Storm,Truck,City Road,No,Evening,No
+Sikkim,Straight Road,15,68,Female,Driver,Rural,Market Area,Light,Signal Jump,Rainy,Car,NH,Yes,Night,No
+Odisha,Cross Junction,3,31,Male,Pedestrian,Urban,City Road,Light,Signal Jump,Storm,Auto,SH,Yes,Morning,Yes
+Delhi,Cross Junction,5,63,Female,Driver,Urban,School Zone,Heavy,Wrong Side,Clear,Bike,City Road,Yes,Evening,No
+Nagaland,Cross Junction,12,59,Male,Driver,Rural,Market Area,Heavy,Drunk Drive,Foggy,Bus,Village Road,No,Afternoon,Yes
+Haryana,T-Junction,12,50,Male,Pedestrian,Rural,Market Area,Light,Overspeed,Storm,Bus,City Road,No,Morning,Yes
+Ladakh,Cross Junction,0,52,Male,Passenger,Urban,School Zone,Medium,Signal Jump,Clear,Car,NH,No,Afternoon,No
+Madhya Pradesh,Roundabout,4,49,Female,Pedestrian,Rural,School Zone,Heavy,No Helmet,Storm,Car,Village Road,No,Night,No
+Punjab,Straight Road,0,18,Male,Driver,Rural,Market Area,Heavy,No Helmet,Foggy,Bike,NH,Yes,Morning,No
+Puducherry,T-Junction,5,65,Female,Pedestrian,Rural,Village Road,Medium,None,Storm,Bus,City Road,Yes,Afternoon,No
+Uttar Pradesh,Y-Junction,15,28,Female,Passenger,Rural,School Zone,Medium,None,Rainy,Bike,City Road,No,Morning,Yes
+West Bengal,Cross Junction,18,27,Male,Driver,Rural,Highway,Medium,Wrong Side,Rainy,Car,SH,Yes,Night,No
+Assam,Cross Junction,6,50,Female,Pedestrian,Rural,Highway,Heavy,Wrong Side,Foggy,Truck,NH,No,Night,Yes
+Gujarat,T-Junction,12,54,Male,Passenger,Rural,Highway,Medium,No Helmet,Rainy,Auto,Village Road,Yes,Afternoon,Yes
+West Bengal,Roundabout,2,33,Female,Pedestrian,Urban,Village Road,Medium,None,Foggy,Bike,SH,No,Afternoon,No
+Puducherry,Straight Road,0,49,Male,Driver,Rural,Highway,Heavy,Overspeed,Clear,Car,SH,Yes,Evening,Yes
+Rajasthan,T-Junction,15,36,Male,Driver,Urban,City Road,Heavy,Drunk Drive,Clear,Car,NH,No,Afternoon,No
+Meghalaya,Roundabout,17,39,Male,Pedestrian,Urban,Market Area,Light,Overspeed,Rainy,Bus,Village Road,Yes,Night,Yes
+Sikkim,T-Junction,19,66,Male,Driver,Urban,City Road,Light,Overspeed,Rainy,Bike,Village Road,Yes,Morning,Yes
+Jammu and Kashmir,Y-Junction,18,30,Male,Driver,Rural,Highway,Heavy,Overspeed,Storm,Truck,NH,No,Morning,Yes
+Puducherry,T-Junction,20,22,Female,Driver,Urban,Market Area,Medium,Overspeed,Clear,Truck,City Road,No,Evening,No
+Mizoram,Y-Junction,19,36,Male,Passenger,Rural,School Zone,Medium,Signal Jump,Rainy,Auto,SH,No,Morning,No
+Mizoram,Cross Junction,14,67,Male,Driver,Urban,Village Road,Light,No Helmet,Rainy,Car,City Road,No,Evening,Yes
+Jammu and Kashmir,Roundabout,7,53,Female,Pedestrian,Rural,School Zone,Heavy,None,Storm,Bike,Village Road,No,Night,No
+Mizoram,T-Junction,6,43,Male,Passenger,Rural,Village Road,Medium,No Helmet,Rainy,Truck,City Road,No,Morning,Yes
+Himachal Pradesh,Cross Junction,12,60,Female,Pedestrian,Rural,School Zone,Heavy,No Helmet,Storm,Bus,SH,Yes,Night,Yes
+Kerala,Roundabout,9,57,Female,Pedestrian,Rural,Highway,Heavy,Drunk Drive,Rainy,Bike,City Road,Yes,Afternoon,No
+Delhi,Cross Junction,5,48,Female,Driver,Rural,Market Area,Heavy,Wrong Side,Clear,Car,SH,Yes,Afternoon,No
+Maharashtra,Y-Junction,11,40,Male,Passenger,Rural,Village Road,Light,No Helmet,Foggy,Truck,NH,Yes,Afternoon,No
+Puducherry,T-Junction,2,19,Male,Passenger,Urban,Highway,Heavy,Signal Jump,Storm,Bike,SH,No,Morning,Yes
+Gujarat,Straight Road,10,39,Male,Pedestrian,Urban,School Zone,Heavy,No Helmet,Foggy,Auto,SH,No,Evening,No
+Uttar Pradesh,T-Junction,9,66,Female,Driver,Rural,Highway,Medium,No Helmet,Storm,Bike,SH,No,Morning,Yes
+Madhya Pradesh,Roundabout,11,38,Male,Passenger,Rural,School Zone,Heavy,Overspeed,Foggy,Auto,Village Road,Yes,Morning,No
+Puducherry,Straight Road,18,38,Male,Passenger,Urban,Market Area,Heavy,Wrong Side,Clear,Bike,City Road,Yes,Night,Yes
+Puducherry,Roundabout,7,45,Male,Pedestrian,Urban,Highway,Light,Wrong Side,Storm,Bike,SH,Yes,Morning,Yes
+Goa,Roundabout,3,26,Female,Driver,Rural,School Zone,Light,Signal Jump,Rainy,Auto,SH,Yes,Afternoon,Yes
+Nagaland,T-Junction,9,44,Male,Passenger,Rural,Highway,Heavy,None,Clear,Auto,Village Road,Yes,Morning,No
+Bihar,Roundabout,8,56,Female,Pedestrian,Urban,Highway,Medium,None,Storm,Bike,Village Road,Yes,Evening,Yes
+Rajasthan,Straight Road,1,20,Male,Pedestrian,Rural,Village Road,Medium,Wrong Side,Foggy,Auto,NH,No,Evening,No
+Jammu and Kashmir,Roundabout,3,25,Male,Passenger,Rural,Market Area,Heavy,Wrong Side,Storm,Car,Village Road,No,Evening,Yes
+Andhra Pradesh,Cross Junction,15,65,Male,Passenger,Urban,City Road,Heavy,Wrong Side,Foggy,Car,NH,Yes,Morning,Yes
+Goa,Straight Road,13,32,Female,Pedestrian,Urban,Market Area,Light,No Helmet,Foggy,Truck,Village Road,Yes,Night,No
+Nagaland,Roundabout,3,68,Male,Passenger,Rural,City Road,Heavy,Wrong Side,Clear,Bus,NH,Yes,Evening,Yes
+Tamil Nadu,Roundabout,15,50,Male,Passenger,Urban,Highway,Medium,Drunk Drive,Foggy,Truck,Village Road,Yes,Morning,No
+Andhra Pradesh,Cross Junction,2,35,Male,Driver,Rural,School Zone,Light,Wrong Side,Storm,Bus,NH,Yes,Evening,No
+Telangana,Roundabout,17,54,Female,Driver,Urban,School Zone,Heavy,Drunk Drive,Rainy,Bike,Village Road,Yes,Night,No
+Delhi,Roundabout,7,29,Male,Pedestrian,Rural,Market Area,Light,None,Storm,Auto,Village Road,Yes,Night,No
+Delhi,Y-Junction,4,26,Female,Pedestrian,Urban,City Road,Heavy,Overspeed,Storm,Bike,Village Road,Yes,Evening,No
+Himachal Pradesh,Straight Road,0,18,Male,Passenger,Rural,City Road,Light,Signal Jump,Foggy,Truck,Village Road,Yes,Night,No
+Arunachal Pradesh,Roundabout,20,33,Female,Passenger,Urban,Highway,Medium,No Helmet,Rainy,Auto,SH,No,Evening,Yes
+Ladakh,Y-Junction,0,58,Female,Pedestrian,Urban,City Road,Light,Overspeed,Rainy,Truck,City Road,Yes,Night,Yes
+Nagaland,T-Junction,20,18,Male,Pedestrian,Rural,Village Road,Heavy,No Helmet,Foggy,Bike,SH,No,Morning,No
+Jharkhand,Straight Road,10,32,Male,Passenger,Urban,City Road,Light,Signal Jump,Foggy,Truck,Village Road,No,Afternoon,Yes
+Jharkhand,Cross Junction,8,59,Female,Pedestrian,Rural,Village Road,Heavy,Drunk Drive,Foggy,Car,SH,Yes,Night,Yes
+Odisha,Straight Road,20,56,Male,Driver,Urban,School Zone,Medium,Wrong Side,Clear,Bike,City Road,Yes,Afternoon,No
+Jammu and Kashmir,Straight Road,15,27,Female,Passenger,Rural,City Road,Heavy,Overspeed,Foggy,Auto,NH,Yes,Evening,No
+Assam,T-Junction,17,20,Female,Pedestrian,Rural,Market Area,Heavy,Wrong Side,Clear,Auto,City Road,Yes,Night,No
+Madhya Pradesh,T-Junction,8,21,Female,Driver,Rural,Highway,Light,Wrong Side,Rainy,Auto,Village Road,Yes,Night,Yes
+Delhi,Cross Junction,17,59,Male,Driver,Rural,Highway,Light,None,Foggy,Bus,City Road,Yes,Night,Yes
+Madhya Pradesh,Cross Junction,13,57,Male,Pedestrian,Urban,Market Area,Heavy,Signal Jump,Clear,Bike,NH,No,Evening,No
+Jharkhand,Cross Junction,0,50,Female,Pedestrian,Rural,Highway,Light,Wrong Side,Foggy,Truck,Village Road,No,Night,Yes
+Karnataka,Roundabout,10,55,Male,Pedestrian,Rural,Highway,Medium,None,Rainy,Bus,Village Road,No,Night,Yes
+Ladakh,Straight Road,16,33,Male,Pedestrian,Rural,School Zone,Heavy,Drunk Drive,Foggy,Auto,City Road,No,Morning,No
+Ladakh,Roundabout,6,24,Female,Pedestrian,Urban,City Road,Medium,Drunk Drive,Foggy,Bus,NH,Yes,Morning,Yes
+West Bengal,Roundabout,8,34,Male,Driver,Urban,Village Road,Light,None,Foggy,Car,SH,Yes,Night,Yes
+Kerala,Straight Road,18,54,Male,Driver,Urban,Market Area,Light,Wrong Side,Foggy,Bus,Village Road,No,Evening,No
+Haryana,Straight Road,10,39,Male,Driver,Urban,Village Road,Medium,No Helmet,Rainy,Bike,City Road,Yes,Night,No
+Uttar Pradesh,T-Junction,5,43,Male,Passenger,Urban,Highway,Light,No Helmet,Rainy,Car,NH,No,Morning,Yes
+Assam,T-Junction,7,38,Male,Driver,Rural,Market Area,Light,None,Rainy,Bike,Village Road,No,Night,Yes
+Gujarat,Cross Junction,7,46,Male,Passenger,Rural,City Road,Medium,Wrong Side,Rainy,Bus,SH,No,Afternoon,No
+Arunachal Pradesh,Roundabout,2,20,Female,Driver,Rural,Highway,Light,Drunk Drive,Foggy,Bus,City Road,Yes,Evening,Yes
+Rajasthan,Y-Junction,12,19,Male,Pedestrian,Rural,City Road,Light,Signal Jump,Storm,Auto,Village Road,Yes,Evening,Yes
+Karnataka,Y-Junction,14,70,Male,Passenger,Rural,Village Road,Medium,Drunk Drive,Rainy,Bike,Village Road,Yes,Afternoon,Yes
+Manipur,Y-Junction,10,28,Female,Pedestrian,Rural,City Road,Heavy,Drunk Drive,Rainy,Car,NH,Yes,Evening,No
+Telangana,Cross Junction,19,41,Male,Passenger,Rural,School Zone,Medium,None,Rainy,Bike,NH,No,Morning,No
+Goa,T-Junction,17,69,Male,Driver,Urban,City Road,Heavy,No Helmet,Rainy,Auto,SH,No,Evening,Yes
+Jammu and Kashmir,Y-Junction,16,36,Male,Driver,Urban,Highway,Light,No Helmet,Storm,Truck,Village Road,No,Night,Yes
+Jharkhand,Cross Junction,9,60,Female,Driver,Urban,Village Road,Light,Wrong Side,Storm,Car,NH,Yes,Morning,No
+Puducherry,Y-Junction,15,28,Male,Pedestrian,Urban,Highway,Heavy,Wrong Side,Storm,Bus,City Road,No,Night,Yes
+Karnataka,Roundabout,19,53,Female,Pedestrian,Rural,Village Road,Light,Drunk Drive,Clear,Bike,NH,No,Night,Yes
+Bihar,Roundabout,13,36,Female,Pedestrian,Rural,Market Area,Medium,Wrong Side,Rainy,Truck,City Road,No,Evening,No
+Mizoram,Straight Road,20,46,Female,Pedestrian,Rural,Highway,Medium,Overspeed,Rainy,Truck,SH,No,Evening,Yes
+Manipur,Y-Junction,14,63,Male,Driver,Urban,Market Area,Light,Drunk Drive,Storm,Bike,City Road,No,Morning,No
+Maharashtra,Roundabout,10,34,Male,Pedestrian,Rural,Highway,Heavy,None,Rainy,Bus,SH,No,Afternoon,No
+Tripura,Cross Junction,3,42,Male,Driver,Urban,Market Area,Medium,Signal Jump,Foggy,Truck,NH,Yes,Afternoon,Yes
+Arunachal Pradesh,Y-Junction,18,29,Female,Passenger,Urban,Highway,Light,Overspeed,Rainy,Auto,Village Road,Yes,Afternoon,Yes
+Haryana,Straight Road,18,30,Male,Passenger,Urban,Village Road,Light,Signal Jump,Foggy,Auto,SH,No,Evening,Yes
+Arunachal Pradesh,Y-Junction,18,59,Male,Driver,Rural,City Road,Medium,No Helmet,Storm,Car,SH,Yes,Evening,No
+Madhya Pradesh,T-Junction,3,50,Female,Passenger,Urban,Highway,Medium,None,Rainy,Bike,NH,No,Afternoon,Yes
+Bihar,Cross Junction,9,58,Female,Pedestrian,Rural,City Road,Light,Overspeed,Storm,Auto,City Road,Yes,Evening,Yes
+Maharashtra,Roundabout,3,40,Female,Pedestrian,Rural,City Road,Light,Drunk Drive,Storm,Bus,Village Road,No,Morning,Yes
+Madhya Pradesh,Y-Junction,2,43,Female,Passenger,Urban,Village Road,Heavy,None,Clear,Bus,NH,Yes,Afternoon,Yes
+Telangana,T-Junction,13,42,Female,Driver,Rural,School Zone,Light,Overspeed,Storm,Bus,Village Road,Yes,Afternoon,Yes
+Tamil Nadu,Cross Junction,16,55,Female,Passenger,Rural,School Zone,Light,Signal Jump,Foggy,Truck,City Road,Yes,Morning,No
+Goa,T-Junction,13,29,Female,Passenger,Rural,School Zone,Heavy,None,Clear,Car,City Road,No,Night,Yes
+Mizoram,Cross Junction,7,43,Male,Passenger,Urban,Village Road,Heavy,Wrong Side,Foggy,Bike,City Road,No,Night,Yes
+Puducherry,Straight Road,2,67,Female,Pedestrian,Rural,Market Area,Medium,Drunk Drive,Storm,Truck,City Road,Yes,Night,No
+Meghalaya,T-Junction,19,27,Female,Passenger,Urban,City Road,Light,Wrong Side,Storm,Auto,SH,No,Morning,No
+Madhya Pradesh,Roundabout,16,56,Male,Pedestrian,Urban,Market Area,Heavy,Wrong Side,Rainy,Bus,City Road,No,Afternoon,No
+Tripura,Y-Junction,13,47,Male,Pedestrian,Rural,Village Road,Light,No Helmet,Rainy,Car,Village Road,No,Night,Yes
+Tripura,Y-Junction,1,55,Female,Driver,Urban,Village Road,Light,Signal Jump,Storm,Bus,City Road,No,Morning,Yes
+Gujarat,Y-Junction,1,42,Female,Driver,Rural,Highway,Heavy,Overspeed,Rainy,Bus,SH,Yes,Afternoon,Yes
+Andhra Pradesh,Roundabout,15,65,Female,Driver,Rural,City Road,Light,Overspeed,Rainy,Bike,Village Road,No,Evening,No
+Delhi,Cross Junction,11,36,Female,Driver,Rural,Highway,Medium,None,Rainy,Bike,NH,Yes,Morning,No
+Manipur,Roundabout,5,27,Female,Driver,Rural,School Zone,Medium,Wrong Side,Rainy,Car,NH,Yes,Night,Yes
+Tamil Nadu,Cross Junction,0,54,Female,Pedestrian,Rural,City Road,Light,Signal Jump,Clear,Auto,Village Road,Yes,Evening,No
+Tamil Nadu,Straight Road,4,35,Male,Driver,Rural,School Zone,Light,Wrong Side,Storm,Auto,SH,No,Evening,No
+Manipur,Roundabout,17,25,Male,Passenger,Urban,Village Road,Heavy,None,Rainy,Bike,NH,No,Morning,Yes
+Jammu and Kashmir,Roundabout,16,65,Female,Passenger,Rural,Village Road,Heavy,Overspeed,Rainy,Bus,NH,Yes,Evening,No
+Jammu and Kashmir,T-Junction,6,55,Female,Pedestrian,Urban,Village Road,Medium,Overspeed,Rainy,Truck,SH,Yes,Morning,No
+Punjab,Roundabout,11,67,Female,Pedestrian,Rural,Village Road,Light,Wrong Side,Storm,Bus,NH,Yes,Morning,Yes
+Gujarat,Straight Road,16,54,Female,Passenger,Urban,City Road,Medium,Drunk Drive,Rainy,Auto,SH,No,Evening,No
+Madhya Pradesh,T-Junction,3,36,Female,Passenger,Urban,Highway,Heavy,Overspeed,Foggy,Bus,NH,Yes,Night,Yes
+Sikkim,T-Junction,10,24,Female,Driver,Rural,School Zone,Light,No Helmet,Storm,Auto,NH,Yes,Afternoon,No
+Sikkim,Straight Road,17,56,Male,Pedestrian,Rural,Market Area,Light,Overspeed,Rainy,Auto,SH,No,Evening,No
+Haryana,Y-Junction,20,57,Female,Pedestrian,Urban,City Road,Light,Overspeed,Clear,Auto,Village Road,No,Evening,Yes
+Gujarat,Cross Junction,0,45,Female,Pedestrian,Urban,Highway,Light,Overspeed,Clear,Truck,Village Road,Yes,Afternoon,Yes
+Meghalaya,Straight Road,10,35,Male,Passenger,Urban,Market Area,Heavy,Overspeed,Foggy,Bus,Village Road,Yes,Afternoon,No
+Arunachal Pradesh,Cross Junction,4,49,Male,Driver,Urban,Market Area,Light,None,Foggy,Car,NH,No,Morning,No
+Meghalaya,Roundabout,12,41,Male,Driver,Urban,Market Area,Heavy,Overspeed,Rainy,Auto,Village Road,Yes,Night,No
+Andhra Pradesh,Y-Junction,16,42,Male,Driver,Urban,Village Road,Light,None,Foggy,Car,NH,Yes,Night,No
+Maharashtra,Y-Junction,4,36,Male,Pedestrian,Urban,Highway,Light,Signal Jump,Rainy,Bus,Village Road,Yes,Night,Yes
+Kerala,Straight Road,15,66,Male,Pedestrian,Urban,City Road,Light,Wrong Side,Rainy,Bus,Village Road,Yes,Afternoon,No
+Haryana,Y-Junction,0,18,Male,Passenger,Rural,Highway,Heavy,No Helmet,Storm,Bus,City Road,No,Night,No
+Chhattisgarh,Straight Road,12,42,Male,Pedestrian,Rural,Village Road,Medium,Overspeed,Storm,Auto,Village Road,No,Evening,Yes
+Ladakh,Y-Junction,6,21,Female,Driver,Urban,City Road,Medium,Wrong Side,Storm,Bus,City Road,No,Evening,No
+Ladakh,Cross Junction,17,58,Female,Passenger,Rural,School Zone,Medium,Signal Jump,Rainy,Bus,NH,Yes,Morning,No
+Arunachal Pradesh,Roundabout,14,53,Female,Pedestrian,Urban,City Road,Medium,Drunk Drive,Foggy,Truck,Village Road,Yes,Afternoon,No
+Jammu and Kashmir,Roundabout,15,69,Male,Passenger,Rural,Village Road,Heavy,Drunk Drive,Clear,Auto,SH,No,Night,Yes
+Karnataka,Straight Road,2,50,Male,Passenger,Rural,City Road,Light,Drunk Drive,Storm,Bike,NH,No,Afternoon,No
+Telangana,T-Junction,11,19,Female,Passenger,Rural,City Road,Medium,Drunk Drive,Clear,Auto,City Road,No,Afternoon,Yes
+Jammu and Kashmir,Y-Junction,3,52,Male,Passenger,Urban,Highway,Medium,Overspeed,Storm,Bus,City Road,No,Evening,No
+Mizoram,Straight Road,11,33,Female,Pedestrian,Rural,Village Road,Medium,No Helmet,Rainy,Truck,NH,No,Night,Yes
+Puducherry,Y-Junction,19,50,Male,Pedestrian,Rural,Market Area,Light,Overspeed,Clear,Bike,SH,No,Night,Yes
+Rajasthan,Y-Junction,6,40,Female,Driver,Rural,School Zone,Heavy,Drunk Drive,Clear,Bus,City Road,No,Morning,Yes
+Chhattisgarh,Cross Junction,13,30,Female,Passenger,Urban,Highway,Heavy,Signal Jump,Rainy,Auto,Village Road,Yes,Night,Yes
+Karnataka,Straight Road,5,44,Female,Driver,Urban,City Road,Light,No Helmet,Rainy,Bike,City Road,No,Evening,No
+Haryana,Y-Junction,3,18,Male,Driver,Rural,Highway,Medium,Overspeed,Clear,Bus,Village Road,Yes,Morning,No
+Manipur,T-Junction,8,69,Female,Driver,Urban,Market Area,Light,None,Foggy,Bus,SH,Yes,Night,Yes
+Andhra Pradesh,T-Junction,13,24,Male,Pedestrian,Rural,School Zone,Medium,Drunk Drive,Rainy,Bike,Village Road,Yes,Afternoon,Yes
+Rajasthan,T-Junction,11,56,Male,Driver,Urban,Village Road,Light,Drunk Drive,Clear,Bus,Village Road,Yes,Morning,No
+Telangana,Y-Junction,6,30,Male,Driver,Rural,City Road,Light,No Helmet,Storm,Car,SH,Yes,Afternoon,No
+Arunachal Pradesh,Y-Junction,17,35,Male,Pedestrian,Rural,School Zone,Heavy,Drunk Drive,Rainy,Bus,NH,No,Afternoon,No
+Manipur,Straight Road,4,38,Male,Passenger,Urban,Village Road,Medium,Signal Jump,Rainy,Bus,Village Road,Yes,Afternoon,No
+Madhya Pradesh,Cross Junction,16,32,Female,Pedestrian,Rural,Village Road,Heavy,Wrong Side,Storm,Auto,City Road,No,Night,No
+Manipur,T-Junction,1,47,Male,Driver,Rural,Market Area,Light,None,Storm,Car,City Road,Yes,Evening,No
+Telangana,Y-Junction,9,42,Male,Pedestrian,Urban,Village Road,Heavy,Wrong Side,Rainy,Car,Village Road,No,Evening,Yes
+Manipur,Y-Junction,20,69,Male,Passenger,Rural,City Road,Medium,No Helmet,Clear,Auto,City Road,No,Afternoon,Yes
+Jharkhand,Y-Junction,10,48,Female,Pedestrian,Rural,Highway,Medium,Overspeed,Rainy,Truck,City Road,No,Night,No
+Uttarakhand,Cross Junction,8,65,Male,Driver,Urban,School Zone,Heavy,No Helmet,Storm,Car,Village Road,Yes,Night,No
+Sikkim,Straight Road,9,43,Female,Pedestrian,Rural,City Road,Medium,Signal Jump,Foggy,Bus,Village Road,Yes,Evening,No
+Delhi,Cross Junction,19,52,Female,Passenger,Urban,City Road,Heavy,Overspeed,Rainy,Truck,Village Road,No,Morning,Yes
+Nagaland,Y-Junction,16,50,Male,Driver,Urban,City Road,Medium,No Helmet,Storm,Bus,Village Road,Yes,Morning,No
+Kerala,Cross Junction,9,24,Male,Passenger,Urban,Village Road,Medium,Wrong Side,Rainy,Truck,City Road,Yes,Morning,Yes
+Bihar,Straight Road,9,54,Female,Passenger,Rural,Village Road,Heavy,Signal Jump,Storm,Bus,City Road,No,Night,Yes
+Rajasthan,Cross Junction,15,46,Male,Passenger,Urban,Village Road,Heavy,Signal Jump,Foggy,Auto,NH,Yes,Night,Yes
+Uttar Pradesh,Roundabout,12,68,Female,Pedestrian,Urban,Village Road,Heavy,Overspeed,Storm,Bus,City Road,No,Evening,Yes
+Tripura,T-Junction,14,57,Male,Driver,Urban,Highway,Medium,None,Storm,Bus,City Road,No,Morning,No
+Meghalaya,T-Junction,20,62,Female,Driver,Rural,School Zone,Heavy,Signal Jump,Storm,Bus,City Road,No,Morning,Yes
+Karnataka,Straight Road,17,58,Male,Driver,Rural,School Zone,Heavy,Wrong Side,Rainy,Bus,NH,No,Afternoon,No
+Rajasthan,Y-Junction,5,36,Male,Pedestrian,Rural,School Zone,Light,Overspeed,Storm,Bike,SH,Yes,Night,Yes
+Punjab,Y-Junction,14,32,Male,Pedestrian,Urban,City Road,Heavy,Wrong Side,Clear,Auto,SH,No,Night,No
+Gujarat,Straight Road,14,52,Female,Passenger,Rural,School Zone,Light,No Helmet,Rainy,Bus,City Road,Yes,Afternoon,No
+Uttar Pradesh,T-Junction,6,55,Male,Passenger,Rural,Village Road,Light,Drunk Drive,Rainy,Truck,SH,No,Afternoon,No
+Tripura,T-Junction,4,61,Male,Driver,Rural,Highway,Heavy,Drunk Drive,Rainy,Bus,Village Road,No,Evening,Yes
+Arunachal Pradesh,Cross Junction,8,64,Female,Driver,Rural,Market Area,Heavy,Drunk Drive,Foggy,Car,City Road,No,Night,Yes
+Punjab,Y-Junction,0,48,Female,Pedestrian,Rural,Market Area,Medium,Drunk Drive,Clear,Auto,NH,No,Night,No
+Haryana,Straight Road,4,34,Female,Pedestrian,Rural,Highway,Medium,Drunk Drive,Rainy,Truck,NH,Yes,Morning,No
+Jharkhand,T-Junction,18,65,Female,Passenger,Urban,Market Area,Heavy,Overspeed,Storm,Bus,Village Road,No,Evening,Yes
+Sikkim,Roundabout,1,68,Male,Driver,Rural,School Zone,Medium,None,Clear,Bike,NH,No,Night,No
+Chhattisgarh,Cross Junction,3,64,Female,Driver,Urban,School Zone,Medium,Signal Jump,Clear,Bus,SH,Yes,Night,No
+Punjab,Y-Junction,14,22,Male,Passenger,Urban,Village Road,Medium,Overspeed,Foggy,Truck,Village Road,No,Afternoon,No
+Nagaland,Cross Junction,3,67,Female,Driver,Rural,School Zone,Heavy,No Helmet,Foggy,Car,Village Road,No,Afternoon,Yes
+Karnataka,Roundabout,6,45,Female,Passenger,Rural,Highway,Heavy,Wrong Side,Foggy,Truck,Village Road,No,Afternoon,Yes
+Haryana,Cross Junction,2,49,Female,Driver,Rural,Village Road,Heavy,Wrong Side,Clear,Bike,Village Road,No,Morning,Yes
+Ladakh,T-Junction,7,18,Male,Driver,Rural,Market Area,Medium,No Helmet,Foggy,Bus,NH,No,Evening,No
+Karnataka,Straight Road,0,59,Female,Pedestrian,Rural,Highway,Light,Drunk Drive,Storm,Bike,City Road,No,Night,Yes
+Tripura,Straight Road,6,55,Male,Passenger,Urban,Village Road,Heavy,Overspeed,Rainy,Bike,City Road,No,Evening,Yes
+Ladakh,Y-Junction,11,30,Female,Pedestrian,Urban,Market Area,Heavy,Overspeed,Clear,Auto,City Road,Yes,Evening,Yes
+Assam,Roundabout,6,62,Female,Passenger,Urban,School Zone,Medium,Overspeed,Rainy,Auto,SH,No,Evening,No
+Mizoram,T-Junction,6,51,Male,Passenger,Urban,Market Area,Heavy,Drunk Drive,Clear,Bike,NH,No,Evening,Yes
+Jharkhand,Cross Junction,5,25,Male,Driver,Urban,Village Road,Light,Wrong Side,Storm,Bus,SH,No,Evening,Yes
+Madhya Pradesh,T-Junction,10,52,Male,Passenger,Rural,School Zone,Heavy,Signal Jump,Storm,Bus,SH,Yes,Night,No
+Arunachal Pradesh,Cross Junction,18,56,Male,Passenger,Rural,Market Area,Heavy,Wrong Side,Foggy,Bus,City Road,No,Evening,Yes
+Chhattisgarh,Cross Junction,6,65,Female,Pedestrian,Rural,School Zone,Medium,Signal Jump,Storm,Bike,City Road,Yes,Evening,No
+Bihar,Y-Junction,8,32,Female,Driver,Urban,School Zone,Heavy,Overspeed,Foggy,Truck,SH,No,Afternoon,No
+Meghalaya,T-Junction,10,70,Female,Passenger,Urban,City Road,Medium,No Helmet,Storm,Bus,NH,Yes,Afternoon,Yes
+Delhi,Straight Road,16,61,Female,Driver,Rural,Market Area,Light,No Helmet,Rainy,Bus,City Road,Yes,Night,No
+Sikkim,Roundabout,17,33,Female,Pedestrian,Rural,Village Road,Heavy,Overspeed,Clear,Truck,NH,No,Morning,Yes
+Tamil Nadu,Cross Junction,18,60,Female,Passenger,Urban,Village Road,Medium,Signal Jump,Storm,Bus,Village Road,Yes,Morning,No
+Nagaland,Roundabout,1,19,Female,Passenger,Urban,Highway,Medium,Drunk Drive,Rainy,Truck,Village Road,No,Evening,No
+Rajasthan,T-Junction,12,33,Female,Driver,Urban,City Road,Light,No Helmet,Clear,Auto,SH,No,Morning,No
+Karnataka,Roundabout,5,22,Male,Pedestrian,Rural,City Road,Light,Overspeed,Storm,Truck,City Road,Yes,Afternoon,Yes
+Maharashtra,Y-Junction,16,47,Female,Passenger,Urban,Market Area,Medium,Wrong Side,Rainy,Truck,City Road,Yes,Evening,No
+Uttar Pradesh,T-Junction,5,45,Female,Driver,Rural,School Zone,Medium,Wrong Side,Rainy,Auto,SH,No,Evening,No
+Tripura,Straight Road,16,62,Female,Driver,Urban,Highway,Medium,No Helmet,Storm,Bus,Village Road,Yes,Night,Yes
+Tripura,Roundabout,18,29,Male,Passenger,Urban,Village Road,Light,Wrong Side,Clear,Auto,Village Road,Yes,Evening,Yes
+Maharashtra,Y-Junction,5,60,Male,Driver,Urban,Highway,Heavy,Wrong Side,Rainy,Truck,NH,Yes,Evening,Yes
+Punjab,Roundabout,15,63,Female,Passenger,Rural,Market Area,Heavy,Overspeed,Foggy,Bike,Village Road,No,Evening,No
+Meghalaya,T-Junction,11,40,Male,Driver,Urban,City Road,Medium,Overspeed,Clear,Bus,Village Road,Yes,Evening,No
+Jammu and Kashmir,Y-Junction,0,65,Male,Driver,Rural,Village Road,Heavy,No Helmet,Foggy,Truck,City Road,No,Morning,No
+Kerala,Roundabout,10,20,Male,Passenger,Rural,School Zone,Heavy,Overspeed,Rainy,Car,City Road,No,Afternoon,Yes
+Nagaland,Straight Road,3,51,Male,Passenger,Rural,Village Road,Medium,Drunk Drive,Rainy,Bus,City Road,No,Afternoon,Yes
+Himachal Pradesh,T-Junction,20,22,Female,Passenger,Urban,Village Road,Heavy,Drunk Drive,Storm,Bike,SH,No,Afternoon,No
+Uttar Pradesh,T-Junction,16,48,Female,Pedestrian,Urban,Highway,Light,No Helmet,Storm,Auto,NH,No,Morning,No
+Odisha,Y-Junction,6,43,Female,Driver,Urban,Highway,Heavy,None,Foggy,Truck,SH,No,Evening,Yes
+Telangana,T-Junction,6,27,Male,Driver,Urban,School Zone,Medium,None,Storm,Bus,SH,No,Morning,Yes
+Himachal Pradesh,Cross Junction,19,44,Male,Passenger,Rural,Village Road,Medium,Overspeed,Foggy,Bus,Village Road,Yes,Morning,Yes
+Delhi,Y-Junction,6,24,Female,Passenger,Urban,Highway,Heavy,None,Clear,Bike,SH,No,Night,Yes
+Madhya Pradesh,Cross Junction,9,21,Male,Driver,Rural,City Road,Light,Drunk Drive,Clear,Auto,SH,No,Morning,No
+Odisha,Y-Junction,8,49,Male,Passenger,Urban,School Zone,Heavy,Overspeed,Storm,Car,SH,No,Afternoon,No
+Uttarakhand,Straight Road,14,59,Male,Driver,Rural,Village Road,Heavy,No Helmet,Foggy,Auto,Village Road,Yes,Afternoon,No
+Gujarat,Straight Road,18,54,Male,Passenger,Rural,City Road,Medium,No Helmet,Foggy,Bus,City Road,Yes,Night,Yes
+Madhya Pradesh,Cross Junction,8,65,Female,Passenger,Urban,Highway,Medium,Overspeed,Foggy,Truck,City Road,No,Evening,Yes
+Jharkhand,Cross Junction,7,70,Female,Driver,Rural,Village Road,Light,Drunk Drive,Storm,Car,Village Road,Yes,Evening,Yes
+Mizoram,Roundabout,12,41,Female,Passenger,Urban,Market Area,Medium,No Helmet,Foggy,Truck,Village Road,Yes,Afternoon,No
+Assam,Cross Junction,6,51,Male,Passenger,Urban,City Road,Medium,Overspeed,Rainy,Bike,NH,Yes,Night,Yes
+Telangana,T-Junction,4,25,Male,Passenger,Rural,Highway,Medium,No Helmet,Rainy,Auto,SH,Yes,Night,Yes
+Telangana,Cross Junction,6,43,Male,Driver,Rural,City Road,Heavy,Signal Jump,Storm,Truck,SH,No,Morning,No
